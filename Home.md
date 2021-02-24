@@ -19,10 +19,24 @@
 
 ***
 
-#  เชื่อมต่อ Jenkins กับ Github เพื่อทำงานร่วมกัน
+# Jenkins สามารถ Pull code จาก GitHub ได้
 ### 1. เปิดหน้าเริ่มต้นขึ้นมาแล้วทำการเลือก Create Job <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/homepage.png) <br/>
 ### 2. ทำการสร้าง Project โดยตั้งชื่อตามต้องการ และเลือกเป็น Freestyle project <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/creategit.png) <br/>
 ### 3. หลังจากติดตั้งเสร็จกดไปที่ Configure เพื่อเชื่อมต่อกับ Github <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/gitproject.png) <br/>
+### 4. เลือกหัวข้อ Source Code Management และเลือก Git หลังจากนั้นก็ทำการใส่ลิ้ง Repository ของ Github ที่เราต้องการ <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotgit.png) <br/>
+### 5. ทำการเพิ่ม User โดยที่เป็นอันเดียวกับที่เป็นเจ้าของ ของ Github ที่ได้ทำการดึงมาใช้งาน <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/adduser.png) <br/>
+### 6. เมื่อทำการตั้งค่าเสร็จแล้ว กลับมาที่หน้าเริ่มต้นและกดคำสั่ง Build Now เพื่อทำการเริ่มทำงาน <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/gitproject.png) <br/>
+### สามารถเข้าไปดูการทำงานได้ตรง Console Output  <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/gitconsole.png)  <br/>
+### 7. เมื่อลองเข้ามาดูใน Workspace ก็จะเห็นไฟล์ที่อยู่ภายใน Github ที่เราได้ใส่ไปในตอนแรก   <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/gitworkspace.png)  <br/>
+
+***
+
+# Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ
