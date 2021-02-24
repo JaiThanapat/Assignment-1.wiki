@@ -39,4 +39,17 @@
 
 ***
 
-# Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ
+# Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ <br/>
+### 1. ทำการเลือก Plug-in Manager แล้วทำการค้นหา Python เพื่อทำการติดตั้งลงใน Jenkins <br/> 
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pluginpython.png)<br/> 
+### สามารถตรวจสอบได้ว่าติดตั้งสำเร็จแล้วจากหน้า Update Center <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/installplugin.png)<br/> 
+### 2. ทำการสร้าง Project โดยเลือกเป็น Freestyle project <br/> 
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pythonproject.png)<br/> 
+### 3. ทำการสร้างไฟล์ .py ไว้ภายในเครื่องและเขียนคำสั่งง่ายๆลงไปเพื่อใช้ในการทดสอบ <br/> 
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pyfile.png) <br/> 
+4. ทำการเข้า Configure แล้วมาที่หัวข้อ Build ทำการสร้าง Execute Python script ขึ้นมาและ Execute Shell <br/> 
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/buildpython.png) <br/> 
+5. ทำการใส่คำสั่งทดสอบแบบง่ายๆดังนี้ <br/>
+ภายใน Execute Shell <br/> `#!/bin/sh` <br/> `python ที่อยู่ของไฟล์ .py` <br/>
+ภายใน Execute Python script <br/> `print("Hello From Jenkins")`
