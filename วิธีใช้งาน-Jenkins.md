@@ -1,4 +1,4 @@
-# วิธีติดตั้ง Jenkins
+# 1. วิธีติดตั้ง Jenkins
 ### 1. เริ่มจากติดตั้ง Java JDK Version 14  <br/>
 ### 2. ทำการติดตั้ง Jenkins ผ่าน Brew <br/>
 ### `brew install jenkins` <br/>
@@ -19,7 +19,7 @@
 
 ***
 
-# Jenkins สามารถ Pull code จาก GitHub ได้
+# 2. Jenkins สามารถ Pull code จาก GitHub ได้
 ### 1. เปิดหน้าเริ่มต้นขึ้นมาแล้วทำการเลือก Create Job <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/homepage.png) <br/>
 ### 2. ทำการสร้าง Project โดยตั้งชื่อตามต้องการ และเลือกเป็น Freestyle project <br/>
@@ -39,7 +39,7 @@
 
 ***
 
-# Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ <br/>
+# 3. Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ <br/>
 ### 1. ทำการเลือก Plug-in Manager แล้วทำการค้นหา Python เพื่อทำการติดตั้งลงใน Jenkins <br/> 
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pluginpython.png)<br/> 
 ### สามารถตรวจสอบได้ว่าติดตั้งสำเร็จแล้วจากหน้า Update Center <br/>
@@ -48,8 +48,28 @@
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pythonproject.png)<br/> 
 ### 3. ทำการสร้างไฟล์ .py ไว้ภายในเครื่องและเขียนคำสั่งง่ายๆลงไปเพื่อใช้ในการทดสอบ <br/> 
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pyfile.png) <br/> 
-4. ทำการเข้า Configure แล้วมาที่หัวข้อ Build ทำการสร้าง Execute Python script ขึ้นมาและ Execute Shell <br/> 
+### 4. ทำการเข้า Configure แล้วมาที่หัวข้อ Build ทำการสร้าง Execute Python script ขึ้นมาและ Execute Shell <br/> 
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/buildpython.png) <br/> 
-5. ทำการใส่คำสั่งทดสอบแบบง่ายๆดังนี้ <br/>
-ภายใน Execute Shell <br/> `#!/bin/sh` <br/> `python ที่อยู่ของไฟล์ .py` <br/>
-ภายใน Execute Python script <br/> `print("Hello From Jenkins")`
+### 5. ทำการใส่คำสั่งทดสอบแบบง่ายๆดังนี้ <br/>
+### ภายใน Execute Shell <br/> `#!/bin/sh` <br/> `python ที่อยู่ของไฟล์ .py` <br/>
+### ภายใน Execute Python script <br/> `print("Hello From Jenkins")` <br/>
+### 6. ทำการกด Build Now และเข้ามาดูภายใน Console Output <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/consolepython.png) <br/>
+
+***
+# 4. Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้
+## 4.1 การติดตั้ง Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้
+### 1. ทำการเข้าไปใน Plug-in Manager แล้วทำการค้นหาคำว่า Robot และทำการติดตั้ง <br/>
+### 2.ตรวจสอบว่าติดตั้งเสร็จสิ้นแล้ว <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pluginrobot.png) <br/>
+## 4.2 ขั้นตอนการทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework และตั้งค่าเพื่อให้แสดงผลลัพธ์การทดสอบได้ <br/>
+### 1. ทำการสร้าง Project โดยเลือกเป็น Freestyle project <br/>
+### 2. ทำการเชื่อมต่อกับ Github ที่มีโค้ดของ Robotframework อยู่เพื่อดึงมาใช้งาน <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotgit.png) <br/>
+### 3. ทำการตั้งค่าผลลัพธ์ที่ออกมาจาก Robotframework  <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotoutput.png) <br/>
+### 4. ทำการกด Build now เพื่อเริ่มทำงานและสามารถดูการทำงานได้จาก Console Output <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotconsole.png) <br/>
+### 5. หากต้องการดูในรูปแบบของกราฟให้กดเลือก Robot Result <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotresult.png) <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotresult2.png) <br/>
