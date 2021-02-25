@@ -60,10 +60,12 @@
 # 4. Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้
 ## 4.1 การติดตั้ง Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้
 ### 1. ทำการเข้าไปใน Plug-in Manager แล้วทำการค้นหาคำว่า Robot และทำการติดตั้ง <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/installplugrobot.png) <br/>
 ### 2.ตรวจสอบว่าติดตั้งเสร็จสิ้นแล้ว <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/pluginrobot.png) <br/>
 ## 4.2 ขั้นตอนการทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework และตั้งค่าเพื่อให้แสดงผลลัพธ์การทดสอบได้ <br/>
 ### 1. ทำการสร้าง Project โดยเลือกเป็น Freestyle project <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/projectrobot.png) <br/>
 ### 2. ทำการเชื่อมต่อกับ Github ที่มีโค้ดของ Robotframework อยู่เพื่อดึงมาใช้งาน <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotgit.png) <br/>
 ### 3. ทำการตั้งค่าผลลัพธ์ที่ออกมาจาก Robotframework  <br/>
@@ -73,3 +75,7 @@
 ### 5. หากต้องการดูในรูปแบบของกราฟให้กดเลือก Robot Result <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotresult.png) <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/robotresult2.png) <br/>
+
+***
+# ภาพสรุปการทำงานโดย Jenkins ทั้ง 3 วิธีการ <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/totaljob.png)
