@@ -55,6 +55,7 @@
 ### ภายใน Execute Python script <br/> `print("Hello From Jenkins")` <br/>
 ### 6. ทำการกด Build Now และเข้ามาดูภายใน Console Output <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/consolepython.png) <br/>
+### จะเห็นได้ว่ามีการแสดงคำสั่งทั้งทีมาจากตัวเครื่องโดยผ่าน Shell Command และ ผ่านโดยตัว Coding ภายใน Jenkins <br/>
 
 ***
 # 4. Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้
