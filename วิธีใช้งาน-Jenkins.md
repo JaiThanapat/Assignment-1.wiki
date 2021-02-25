@@ -4,6 +4,7 @@
 ### `brew install jenkins-lts` <br/>
 ### 3. ทำการแก้ไข Config ของ Jenkins ก่อนโดยใช้ Terminal แล้วพิมพ์คำสั่งนี้ลงไป <br/>
 ### `sudo nano /usr/local/opt/jenkins-lts/homebrew.mxcl.jenkins-lts.plist` <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/editadd.png) <br/>
 ### แล้วทำการเปลี่ยน Port ให้เป็น 0.0.0.0 เพื่อให้สามารถเปิดใน localhost ได้ <br/>
 ### 4. ทำการเปิดใช้งาน Jenkins โดยใช้คำสั่งผ่าน Terminal <br/> 
 ### `brew services start jenkins-lts`
@@ -53,6 +54,7 @@
 ### 5. ทำการใส่คำสั่งทดสอบแบบง่ายๆดังนี้ <br/>
 ### ภายใน Execute Shell <br/> `#!/bin/sh` <br/> `python ที่อยู่ของไฟล์ .py` <br/>
 ### ภายใน Execute Python script <br/> `print("Hello From Jenkins")` <br/>
+![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/codepython.png)
 ### 6. ทำการกด Build Now และเข้ามาดูภายใน Console Output <br/>
 ![](https://github.com/JaiThanapat/Assignment-1/blob/main/image_jenkins/consolepython.png) <br/>
 ### จะเห็นได้ว่ามีการแสดงคำสั่งทั้งทีมาจากตัวเครื่องโดยผ่าน Shell Command และ ผ่านโดยตัว Coding ภายใน Jenkins <br/>
